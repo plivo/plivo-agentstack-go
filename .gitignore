@@ -1,0 +1,40 @@
+# Binaries (compiled examples end up in repo root)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/audio_stream
+/background_audio
+/basic_agent
+/buy_number
+/byollm
+/byollm_echo
+/callback_server
+/framework_integration
+/full_pipeline
+/full_pipeline_fallback
+/metrics
+/multi_party
+/outbound_call
+/pipeline_mcp
+/pipeline_modes
+/prebuilt_tools
+/s2s_agent
+/send_sms
+/whatsapp
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
